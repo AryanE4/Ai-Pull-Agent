@@ -6,7 +6,7 @@ An autonomous code-review agent that watches a GitHub repository, and whenever a
 
 *Live in production on **Railway** (Docker, auto-deploy from `main`), running on Groq's `openai/gpt-oss-120b`.*
 
-![Demo — undefined function caught on a live PR](docs/images/demo.png)
+![Demo — undefined function caught on a live PR]()
 
 ---
 
